@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+```
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+<title>Gen AI Assistant</title>
+
+<link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+```
+
+</head>
+
+<body>
+
+```
+<div class="app">
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <div class="logo">
+            🤖 Gen AI
+        </div>
+
+        <div class="sidebar-buttons">
+
+            <button onclick="newChat()">
+                ➕ New Chat
+            </button>
+
+            <button onclick="clearHistory()">
+                🗑 Clear History
+            </button>
+
+        </div>
+
+        <div class="sidebar-footer">
+
+            <p>AI Chatbot Project</p>
+            <small>Flask + HTML + CSS + JS</small>
+
+        </div>
+
+    </div>
+
+    <!-- Main Chat Area -->
+
+    <div class="chat-area">
+
+        <div class="header">
+
+            <h2>Gen AI Assistant</h2>
+
+            <span class="status">
+                ● Online
+            </span>
+
+        </div>
+
+        <div id="chatbox" class="chatbox">
+
+            <div class="bot">
+                👋 Hello! Welcome to Gen AI Assistant.
+                <br>
+                Ask me about:
+                <br>
+                Python, HTML, CSS, JavaScript,
+                AI, Machine Learning, Internship
+                and more.
+            </div>
+
+        </div>
+
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="message"
+                placeholder="Type your message here...">
+
+            <button onclick="sendMessage()">
+                Send
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script
+    src="{{ url_for('static', filename='script.js') }}">
+</script>
+```
+
+</body>
+
+</html>

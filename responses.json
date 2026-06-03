@@ -1,0 +1,233 @@
+{
+  "hello": [
+    "Hello! How can I help you today?",
+    "Hi there! Welcome to Gen AI Assistant.",
+    "Greetings! Nice to meet you."
+  ],
+
+  "hi": [
+    "Hi!",
+    "Hello there!",
+    "Welcome back."
+  ],
+
+  "how are you": [
+    "I am doing great. Thanks for asking!",
+    "I'm fine and ready to assist you.",
+    "Everything is running perfectly."
+  ],
+
+  "your name": [
+    "My name is Gen AI Assistant.",
+    "You can call me AI Bot."
+  ],
+
+  "who created you": [
+    "I was developed as an AI chatbot project using Flask, HTML, CSS and JavaScript."
+  ],
+
+  "bye": [
+    "Goodbye!",
+    "Have a wonderful day.",
+    "See you again soon."
+  ],
+
+  "thank you": [
+    "You're welcome!",
+    "Happy to help.",
+    "Anytime!"
+  ],
+
+  "python": [
+    "Python is a popular programming language.",
+    "Python is widely used in AI and Web Development."
+  ],
+
+  "java": [
+    "Java is an object-oriented programming language.",
+    "Java is widely used for enterprise applications."
+  ],
+
+  "c language": [
+    "C is a powerful programming language used in system programming."
+  ],
+
+  "c++": [
+    "C++ supports object-oriented programming and high performance applications."
+  ],
+
+  "html": [
+    "HTML is used to create web pages.",
+    "HTML stands for HyperText Markup Language."
+  ],
+
+  "css": [
+    "CSS is used to style web pages.",
+    "CSS stands for Cascading Style Sheets."
+  ],
+
+  "javascript": [
+    "JavaScript adds interactivity to websites.",
+    "JavaScript runs directly inside web browsers."
+  ],
+
+  "react": [
+    "React is a JavaScript library used to build user interfaces."
+  ],
+
+  "flask": [
+    "Flask is a lightweight Python web framework."
+  ],
+
+  "django": [
+    "Django is a high-level Python web framework."
+  ],
+
+  "machine learning": [
+    "Machine Learning is a subset of Artificial Intelligence.",
+    "ML allows systems to learn from data."
+  ],
+
+  "artificial intelligence": [
+    "AI enables machines to mimic human intelligence.",
+    "Artificial Intelligence helps computers perform intelligent tasks."
+  ],
+
+  "deep learning": [
+    "Deep Learning uses neural networks to solve complex problems."
+  ],
+
+  "data science": [
+    "Data Science combines statistics, programming and analytics."
+  ],
+
+  "database": [
+    "A database is used to store and manage data."
+  ],
+
+  "sql": [
+    "SQL is used to communicate with databases."
+  ],
+
+  "mysql": [
+    "MySQL is a popular relational database management system."
+  ],
+
+  "mongodb": [
+    "MongoDB is a NoSQL database that stores data in JSON-like documents."
+  ],
+
+  "computer": [
+    "A computer is an electronic device that processes data."
+  ],
+
+  "internet": [
+    "The Internet is a global network connecting millions of devices."
+  ],
+
+  "cloud computing": [
+    "Cloud computing provides computing services over the internet."
+  ],
+
+  "cyber security": [
+    "Cyber security protects systems and data from digital attacks."
+  ],
+
+  "college": [
+    "Education helps build knowledge and skills."
+  ],
+
+  "student": [
+    "Students should focus on learning, practice and consistency."
+  ],
+
+  "internship": [
+    "Internships provide practical industry experience.",
+    "Internships help bridge academic knowledge with real-world work."
+  ],
+
+  "project": [
+    "Projects help demonstrate practical skills and creativity."
+  ],
+
+  "resume": [
+    "A resume highlights your education, skills and experience."
+  ],
+
+  "job": [
+    "Continuous learning and strong skills improve job opportunities."
+  ],
+
+  "software company": [
+    "Popular software companies include Microsoft, Google, Amazon, Oracle and IBM."
+  ],
+
+  "google": [
+    "Google is a multinational technology company known for its search engine."
+  ],
+
+  "microsoft": [
+    "Microsoft develops Windows, Office and Azure cloud services."
+  ],
+
+  "amazon": [
+    "Amazon is a global e-commerce and cloud computing company."
+  ],
+
+  "apple": [
+    "Apple is known for products like iPhone, MacBook and iPad."
+  ],
+
+  "india": [
+    "India is one of the world's largest and most diverse countries."
+  ],
+
+  "capital of india": [
+    "The capital of India is New Delhi."
+  ],
+
+  "prime minister of india": [
+    "The Prime Minister of India is Narendra Modi."
+  ],
+
+  "today": [
+    "I cannot access real-time dates without an API, but I can answer many general questions."
+  ],
+
+  "time": [
+    "I cannot check the current time without internet access."
+  ],
+
+  "weather": [
+    "I cannot access live weather information without an API."
+  ],
+
+  "motivation": [
+    "Success comes from consistency and continuous learning.",
+    "Keep learning and never stop improving."
+  ],
+
+  "goal": [
+    "Set clear goals, stay focused and work consistently."
+  ],
+
+  "success": [
+    "Success is achieved through dedication, discipline and persistence."
+  ],
+
+  "good morning": [
+    "Good morning! Have a productive day ahead."
+  ],
+
+  "good afternoon": [
+    "Good afternoon! Hope you're having a great day."
+  ],
+
+  "good evening": [
+    "Good evening! How can I help you?"
+  ],
+
+  "good night": [
+    "Good night! Sleep well and take care."
+  ]
+}

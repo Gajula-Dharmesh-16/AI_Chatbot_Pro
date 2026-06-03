@@ -1,0 +1,361 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+
+    background:
+    linear-gradient(
+    135deg,
+    #0b1020,
+    #111827,
+    #1e1b4b,
+    #312e81
+    );
+}
+
+/* APP */
+
+.app{
+    display:flex;
+    height:100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+
+    width:280px;
+
+    background:
+    linear-gradient(
+    180deg,
+    #111827,
+    #1f2937
+    );
+
+    border-right:
+    1px solid rgba(255,255,255,.08);
+
+    padding:25px;
+
+    display:flex;
+    flex-direction:column;
+}
+
+.logo{
+
+    color:#38bdf8;
+
+    font-size:30px;
+
+    font-weight:700;
+
+    margin-bottom:35px;
+
+    text-align:center;
+}
+
+.sidebar-buttons{
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.sidebar button{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:14px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    color:white;
+
+    background:
+    linear-gradient(
+    135deg,
+    #06b6d4,
+    #3b82f6
+    );
+
+    transition:.3s;
+}
+
+.sidebar button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 10px 20px rgba(59,130,246,.35);
+}
+
+.sidebar-footer{
+
+    margin-top:auto;
+
+    color:#94a3b8;
+
+    font-size:14px;
+
+    line-height:1.8;
+}
+
+/* CHAT AREA */
+
+.chat-area{
+
+    flex:1;
+
+    display:flex;
+
+    flex-direction:column;
+}
+
+/* HEADER */
+
+.header{
+
+    height:90px;
+
+    padding:0 35px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    color:white;
+
+    background:
+    rgba(255,255,255,.03);
+
+    border-bottom:
+    1px solid rgba(255,255,255,.08);
+}
+
+.header h2{
+
+    font-size:46px;
+
+    font-weight:700;
+}
+
+.status{
+
+    color:#22c55e;
+
+    font-size:18px;
+
+    font-weight:600;
+}
+
+/* CHAT BOX */
+
+.chatbox{
+
+    flex:1;
+
+    overflow-y:auto;
+
+    padding:30px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+/* BOT MESSAGE */
+
+.bot{
+
+    max-width:70%;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    color:#f8fafc;
+
+    background:
+    linear-gradient(
+    135deg,
+    #0891b2,
+    #0ea5e9
+    );
+
+    box-shadow:
+    0 8px 20px rgba(14,165,233,.3);
+
+    animation:fade .4s ease;
+}
+
+/* USER MESSAGE */
+
+.user{
+
+    max-width:70%;
+
+    margin-left:auto;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    color:white;
+
+    background:
+    linear-gradient(
+    135deg,
+    #7c3aed,
+    #9333ea
+    );
+
+    box-shadow:
+    0 8px 20px rgba(147,51,234,.3);
+
+    animation:fade .4s ease;
+}
+
+/* INPUT */
+
+.input-area{
+
+    padding:25px;
+
+    display:flex;
+
+    gap:15px;
+
+    border-top:
+    1px solid rgba(255,255,255,.08);
+}
+
+.input-area input{
+
+    flex:1;
+
+    padding:18px 22px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:50px;
+
+    background:#1e293b;
+
+    color:white;
+
+    font-size:16px;
+}
+
+.input-area input::placeholder{
+
+    color:#94a3b8;
+}
+
+.input-area button{
+
+    width:140px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    background:
+    linear-gradient(
+    135deg,
+    #7c3aed,
+    #a855f7
+    );
+
+    transition:.3s;
+}
+
+.input-area button:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:
+    0 10px 25px rgba(168,85,247,.4);
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#475569;
+
+    border-radius:10px;
+}
+
+/* ANIMATION */
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(10px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+    .sidebar{
+
+        display:none;
+    }
+
+    .header h2{
+
+        font-size:28px;
+    }
+
+    .bot,
+    .user{
+
+        max-width:90%;
+    }
+}
